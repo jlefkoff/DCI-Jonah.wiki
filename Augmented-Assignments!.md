@@ -1,0 +1,1 @@
+An augmented assignment is an assignment upon which the student has incorporated technology into.

@@ -7,7 +7,7 @@ I made this light up mole with an arduino pro micro. The code can be found in th
 ![](https://imgur.com/a/1LnF9XH)
 
 ## #2 3D Printed Cartogram Map for AP Human Geography
-![A 3D rendering of the final product](https://imgur.com/a/hqcywu5)
+![A 3D rendering of the final product](https://firebasestorage.googleapis.com/v0/b/ap-human.appspot.com/o/Screen%20Shot%202019-05-10%20at%201.22.09%20PM.png?alt=media&token=e06058aa-6be5-4083-be1c-b1748239d886)
 
 ## #3 Documentation on how to setup Sparkfun 7-segment Displays on raspberry pi.
 I created a medium post on how to hook up a type of large seven segment displays to a raspberry pi. The article can be found [here](https://medium.com/@jonah.lefkoff/how-to-hook-up-the-sparkfun-7-segment-display-to-a-raspberry-pi-577591ba94b5?source=friends_link&sk=515f1d7bb9996429f66da248634b4575)

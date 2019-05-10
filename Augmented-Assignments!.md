@@ -4,7 +4,7 @@ An augmented assignment is an assignment upon which the student has incorporated
 
 ## #1 Light Up Mole for Chemistry
 I made this light up mole with an arduino pro micro. The code can be found in the augmented assignments folder in the repository
-![](https://imgur.com/a/1LnF9XH)
+![](https://firebasestorage.googleapis.com/v0/b/ap-human.appspot.com/o/20190510_131314.jpg?alt=media&token=5c6e346e-8849-457c-946d-a2dc5bafe7ae)
 
 ## #2 3D Printed Cartogram Map for AP Human Geography
 ![A 3D rendering of the final product](https://firebasestorage.googleapis.com/v0/b/ap-human.appspot.com/o/Screen%20Shot%202019-05-10%20at%201.22.09%20PM.png?alt=media&token=e06058aa-6be5-4083-be1c-b1748239d886)

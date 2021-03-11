@@ -1,0 +1,2 @@
+## For this Project, I created a speedometer using a raspberry pi and a garmin lidar lite v3 module. 
+The hardest part about this project was getting an accurate speed estimate from an average of lidar values. 

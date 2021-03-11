@@ -1,0 +1,1 @@
+## I created a wiki detailing all of my knowledge on how to operate my school's theater tech booth over my 8 years of running shows successfully in it.

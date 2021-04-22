@@ -15,3 +15,7 @@ I created a medium post on how to hook up a type of large seven segment displays
 
 ## #4 Interactive Webpage for imagined world in Classic Sci-FI
 I created an interactiver webpage to go along with my presentation of a fictional world set in the future. You can view it [here](https://jlefkoff.com/map/)
+
+## #5 Infinity Mirror Lamp for Digital Art
+I created an infiity mirror lamp with capacitive touch controls.  
+<img src="https://imgur.com/69zVdRT.png" width="500" height="900" />

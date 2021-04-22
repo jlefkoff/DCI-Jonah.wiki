@@ -19,3 +19,5 @@ I created an interactiver webpage to go along with my presentation of a fictiona
 ## #5 Infinity Mirror Lamp for Digital Art
 I created an infiity mirror lamp with capacitive touch controls.  
 <img src="https://imgur.com/69zVdRT.png" width="500" height="900" />
+![insides of the outer portion](https://imgur.com/5ySjtd6.png)
+![  ](https://imgur.com/SHEwAbo.png)

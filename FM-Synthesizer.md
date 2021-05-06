@@ -1,5 +1,5 @@
 # I present to you... **THE JONAHTRON 3000**
-![](https://imgur.com/2ouCKU3.png)
+![](https://imgur.com/MEfmfZB.png)
 This project is my final project, and represents the culmination of a lot of learning and building.
 
 ## Why?
@@ -15,4 +15,6 @@ Then, I designed a laser engraved panel for all of the switches, potentiometers,
 I ordered the parts from Digikey, an electronics supplier. I got the sheet of stainless steel from Amazon, the land of free shipping.  
 Then, I inserted all of the parts and soldered them all together.
 ![](https://imgur.com/g0ZMUqe.png)
+Lots of soldering. Like a ton.
+![](https://imgur.com/sDr5h7G.png)
 

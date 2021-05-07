@@ -20,7 +20,7 @@ A major project is something that I dreamed up outside of class time and spent c
 ||||
 |:-------------------------:|:-------------------------:|:-------------------------:|
 |<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Interactive-Network-Topology"><img width="1604" src="https://imgur.com/hzy7rfo.png" alt="" /></a>  Interactive Network Topology |<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Interactive-Network-Topology"><img width="1604" src="https://imgur.com/lRNU4kV.png" alt="" /></a>  LIDAR Speedometer |<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Touch-Interface-for-LED-Matrix"><img width="1604" src="https://images-na.ssl-images-amazon.com/images/I/51Fju0ie9sL._AC_SL1000_.jpg" alt="" /></a>  LED Matrix Touch Interface |
-<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Dawson-Tech-Booth-Docs"><img width="1604" src="https://imgur.com/neQCtQT.png" alt="" /></a>  Analog Synthesizer|| 
+<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Dawson-Tech-Booth-Docs"><img width="1604" src="https://camo.githubusercontent.com/5ea341a4122633c963e4d1fe937cdf754d80779857574dd29389b014b34427a5/68747470733a2f2f696d6775722e636f6d2f4d45666d665a422e706e67" alt="" /></a>  Analog Synthesizer|| 
 
 # Augmented Assignments
 

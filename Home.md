@@ -11,7 +11,7 @@ I have finished the program with an impressive portfolio of projects tailored to
 
 An augmented assignment is when I took a standard assignment and put my own technological spin on it. _Scroll down to see them!_
 
-* Second, I made five major projects. **What is a major project?**
+* Second, I made four major projects. **What is a major project?**
 
 A major project is something that I dreamed up outside of class time and spent considerable time and effort to create. I showcased one or two of these a year. _Scroll down to see them!_
 
@@ -20,7 +20,7 @@ A major project is something that I dreamed up outside of class time and spent c
 ||||
 |:-------------------------:|:-------------------------:|:-------------------------:|
 |<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Interactive-Network-Topology"><img width="1604" src="https://imgur.com/hzy7rfo.png" alt="" /></a>  Interactive Network Topology |<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Interactive-Network-Topology"><img width="1604" src="https://imgur.com/lRNU4kV.png" alt="" /></a>  LIDAR Speedometer |<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Touch-Interface-for-LED-Matrix"><img width="1604" src="https://images-na.ssl-images-amazon.com/images/I/51Fju0ie9sL._AC_SL1000_.jpg" alt="" /></a>  LED Matrix Touch Interface |
-<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Dawson-Tech-Booth-Docs"><img width="1604" src="https://s3-us-west-2.amazonaws.com/linuxserver-docs/images/bookstack-logo500x500.png" alt="" /></a>  Tech Booth Manual|<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Dawson-Tech-Booth-Docs"><img width="1604" src="https://imgur.com/neQCtQT.png" alt="" /></a>  Analog Synthesizer| 
+<a href="https://github.com/jlefkoff/DCI-Jonah/wiki/Dawson-Tech-Booth-Docs"><img width="1604" src="https://imgur.com/neQCtQT.png" alt="" /></a>  Analog Synthesizer|| 
 
 # Augmented Assignments
 

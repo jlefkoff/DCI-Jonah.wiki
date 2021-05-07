@@ -16,7 +16,7 @@ While creating my LIDAR speedometer, I ran into a number of issues in properly d
 Sparkfun actually ended up including my guide on their own page for the displays! [Link](https://learn.sparkfun.com/tutorials/large-digit-driver-hookup-guide#resources-and-going-further)
 
 ## #4 Interactive Webpage for imagined world in Classic Sci-FI
-In classic science fiction, an English elective class I was in first semester of Junior year, we were tasked with coming up with a completely imagined world. As an aide to the presentation my group gave in class, I created an interactive webpage for the fictional world set in the future. You can view it [here](https://jlefkoff.com/map/)
+In classic science fiction, an English elective class I was in first semester of Junior year, we were tasked with coming up with a completely imagined world. As an aide to the presentation my group gave in class, I created an interactive webpage for the fictional world set in the future. You can view it [here](https://jlefkoff.com/map)
 
 ## #5 Infinity Mirror Lamp for Digital Art
 In digital art, we were assigned a project to create a three dimensional laser etched art piece. I went one step further by creating an infinity mirror  with capacitive touch controls. This lamp emits light out of the top and sides, and can be controlled over wifi, bluetooth, or touch. The patern on the top is one of Penrose tiles. [This](https://en.wikipedia.org/wiki/Penrose_tiling) tiling is the simplest aperiodic tiling in math. It creates a fascinating pattern that is impossible to replicate.  
